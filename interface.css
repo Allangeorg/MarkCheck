@@ -1,0 +1,74 @@
+.stMainBlockContainer {
+    max-width: 76rem;
+    padding-top: 4.25rem;
+    padding-bottom: 3rem;
+}
+
+.mc-hero {
+    color: #f4fffc;
+    border-radius: 1.1rem;
+    padding: clamp(1.45rem, 4vw, 2.5rem);
+    background: radial-gradient(ellipse at 100% 135%, #187e70 0, transparent 55%),
+                linear-gradient(115deg, #122b36, #124d50);
+    border: 1px solid #286366;
+}
+
+.mc-hero h1 {
+    color: inherit;
+    font-size: clamp(2.1rem, 5vw, 3.25rem);
+    line-height: 1.06;
+    letter-spacing: -0.052em;
+    margin: 0;
+    padding: 0;
+}
+
+.mc-hero p {
+    color: #d0ede8;
+    margin: 0.55rem 0 0;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.st-key-jee_workspace,
+.st-key-markcheck_workspace {
+    margin-top: 0.35rem;
+}
+
+.st-key-jee_review_panel,
+.st-key-jee_score_panel,
+.st-key-markcheck_sheet_panel,
+.st-key-markcheck_review_panel {
+    background: var(--secondary-background-color);
+    border-radius: 0.8rem;
+}
+
+.st-key-jee_score_panel [data-testid="stMetric"],
+.st-key-markcheck_review_panel [data-testid="stMetric"] {
+    border-inline-start: 0.25rem solid var(--primary-color, #08776d);
+    padding: 0.7rem 0.95rem;
+    background: color-mix(in srgb, var(--primary-color, #08776d) 8%, var(--secondary-background-color));
+    border-radius: 0.6rem;
+}
+
+.st-key-jee_review_panel [data-testid="stImage"] img {
+    border: 1px solid var(--border-color, #d7e2e1);
+    border-radius: 0.4rem;
+}
+
+.st-key-jee_review_panel button[data-testid="stBaseButton-primary"] {
+    background-color: #08776d;
+    border-color: #08776d;
+    color: #ffffff;
+}
+
+.st-key-jee_review_panel button[data-testid="stBaseButton-primary"]:hover {
+    background-color: #075c55;
+    border-color: #075c55;
+}
+
+@media (max-width: 640px) {
+    .stMainBlockContainer {
+        padding-top: 4rem;
+        padding-inline: 1rem;
+    }
+}
